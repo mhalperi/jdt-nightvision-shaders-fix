@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "io.github.fimlys.jdtnvfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameRendererNightVisionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8"
+}
